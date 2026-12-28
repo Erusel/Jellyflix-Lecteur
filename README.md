@@ -7,12 +7,12 @@ Lecteur vidéo façon Netflix. Module de **Jellyflix** pour Jellyfin, chargé pa
 - Double-clic gauche / droite : −10 s / +10 s
 - Vitesse, format d'image, luminosité / contraste / saturation, taille des sous-titres, minuteur de sommeil
 - Capture d'écran, Picture-in-Picture, statistiques, raccourcis clavier étendus
-- Intro Jellyflix au lancement si **Jellyflix Intro** est installé
+- Intro Jellyflix au lancement si **Jellyflix Interface** est installé
 
 ## Prérequis
 
 - Jellyfin **10.11** ou **12.x**, client web (navigateur, Jellyfin Media Player…)
-- [**Jellyflix Core**](https://github.com/Erusel/Jellyflix-Core) : c'est lui qui charge les scripts de ce module
+- [**Jellyflix Core**](https://github.com/Erusel/Jellyflix-Core) **1.1.0 ou plus** : c'est lui qui charge les scripts de ce module
 - le [thème CSS Jellyflix](https://github.com/Erusel/Jellyflix) (une ligne dans *Tableau de bord → Général → CSS personnalisé*)
 
 ## Installation
@@ -32,9 +32,9 @@ Installation à la main : prendre le zip de la [dernière release](https://githu
 
 | Fichier | Rôle |
 |---|---|
-| `src/Web/10-player.js` | le lecteur (ses réglages sont dans le lecteur lui-même) |
+| `src/Web/350-player.js` | le lecteur (ses réglages sont dans le lecteur lui-même) |
 
-Les scripts de `src/Web/` sont intégrés à la DLL ; Jellyflix Core les assemble avec ceux des autres modules, dans l'ordre alphabétique des fichiers.
+Les scripts de `src/Web/` sont intégrés à la DLL ; Jellyflix Core les assemble avec ceux des autres modules, dans l'ordre du numéro qui commence leur nom (tous modules confondus : Core 0xx, Interface 1xx à 4xx et 900, Lecteur 350, Studio 600, Planning 700, Notifications 800).
 
 ## Compiler
 

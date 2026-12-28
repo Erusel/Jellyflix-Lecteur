@@ -6,6 +6,5 @@
   "owner": "Erusel",
   "category": "General",
   "overview": "Lecteur vidéo façon Netflix",
-  "description": "Refonte du lecteur : passer l'intro / le générique, épisode suivant, écran de pause, double-clic ±10 s, vitesse, image, sous-titres, minuteur de sommeil, capture, Picture-in-Picture, raccourcis. Nécessite Jellyflix Core.",
-  "order": 50
+  "description": "Refonte du lecteur : passer l'intro / le générique, épisode suivant, écran de pause, double-clic ±10 s, vitesse, image, sous-titres, minuteur de sommeil, capture, Picture-in-Picture, raccourcis. Nécessite Jellyflix Core."
 }
